@@ -1,0 +1,72 @@
+/* DEKSTOP AND TABLET */
+
+@media screen and (max-width: 1200px) {
+  .page-layout {
+    flex-direction: column;
+    padding: 1.5rem;
+    gap: 1.5rem;
+  }
+
+  .navigation-sidebar {
+    flex: none;
+    width: 100%;
+    padding: 1.5rem;
+  }
+
+  .section__pic-container img {
+    width: 160px;
+    height: 160px;
+  }
+
+  .grid-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* PHONE */
+
+@media screen and (max-width: 600px) {
+  .page-layout {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+  }
+
+
+  .main-content {
+    display: contents;
+  }
+
+  #profile {
+    order: 1;
+    margin-bottom: 1rem;
+  }
+
+  .navigation-sidebar {
+    order: 2;
+  }
+
+  .grid-container {
+    order: 3;
+    grid-template-columns: 1fr;
+  }
+
+  .title {
+    font-size: 4.5rem;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+    box-sizing: border-box;
+  }
+
+  .section__text__p2 {
+    font-size: 1.5rem;
+    padding: 0.5rem;
+    margin-bottom: 0.5rem;
+    box-sizing: border-box;
+  }
+
+  .nav-links {
+    font-size: 1.3rem;
+  }
+}

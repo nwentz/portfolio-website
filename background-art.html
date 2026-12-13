@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nora Wentz Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+  </head>
+  <body>
+
+    <div class="page-layout">
+
+      <!-- LEFT SIDEBAR -->
+      <aside class="navigation-sidebar">
+        <div class="section__pic-container">
+          <img src="imgs/Me.jpeg" alt="profile picture" />
+        </div>
+
+        <!-- NAVIGATION -->
+        <nav id="desktop-nav">
+          <ul class="nav-links">
+            <li><a href="character-art.html">Character Art</a></li>
+            <li><a href="background-art.html" aria-current="page">Background Art</a></li>
+            <li><a href="storyboards.html">Storyboards</a></li>
+            <li><a href="animation.html">Animation</a></li>
+          </ul>
+        </nav>
+
+        <!-- CONTACT -->
+        <div id="contact">
+          <h2 class="contact-title">Contact Me</h2>
+          <div class="contact-info-upper-container">
+            <div class="contact-info-container">
+              <p><a href="mailto:norawentaway12@gmail.com">norawentaway12@gmail.com</a></p>
+            </div>
+            <div class="contact-info-container">
+              <p><a href="https://www.linkedin.com/in/nora-wentz-885883253/" target="_blank">LinkedIn</a></p>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- MAIN CONTENT -->
+      <main class="main-content">
+
+        <!-- INTRO / PROFILE SECTION -->
+        <section id="profile">
+          <div class="section__text">
+            <h1 class="title">NORA WENTZ</h1>
+            <p class="section__text__p2">Artist, Designer, Animator</p>
+            <div id="socials-container"></div>
+          </div>
+        </section>
+
+        <!-- PORTFOLIO GRID -->
+        <div class="grid-container">
+          <div class="card"><img src="imgs/Wizard.png" alt="wizard"></div>
+          <div class="card"><img src="imgs/Bear.png" alt="bear"></div>
+          <div class="card"><img src="imgs/Kitchen.png" alt="kitchen"></div>
+          <div class="card"><img src="imgs/Dining Room.png" alt="dining-room"></div>
+          <div class="card"><img src="imgs/Isometric.JPG" alt="isometric"></div>
+          <div class="card"><img src="imgs/Santa.png" alt="santa"></div>
+        </div>
+
+      </main>
+    </div>
+
+    <footer>
+      <p>Copyright &#169; 2026 Nora Wentz. All Rights Reserved.</p>
+    </footer>
+
+    <!-- LIGHTBOX -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Media viewer">
+      <button class="lightbox-close" aria-label="Close">&times;</button>
+      <img class="lightbox-img" src="" alt="" />
+      <video class="lightbox-video" src="" controls playsinline></video>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
